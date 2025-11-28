@@ -12,10 +12,10 @@ define('APP_URL', $protocol . $host . $baseDir);
 
 $_app_stage = 'Live'; # Do not change this
 
-$db_host    = "mysql"; # Database Host
+$db_host    = "digital-phpnuxbilldb-e8plxc"; # Database Host
 $db_port    = "";   # Database Port. Keep it blank if you are un sure.
 $db_user    = "nuxbill"; # Database Username
-$db_pass    = "12345678"; # Database Password
+$db_pass    = "amy4tct.WUJ0jvp.vuk"; # Database Password
 $db_name    = "nuxbill"; # Database Name
 
 
